@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+  <form>
+    <table>
+      <tr>
+        <td>FIRST NAME</td>
+        <td><input type="text" maxlength="30" pattern="[A-Za-z]+" required></td>
+      </tr>
+      <tr>
+        <td>LAST NAME</td>
+        <td><input type="text" maxlength="30" pattern="[A-Za-z]+" required></td>
+      </tr>
+      <tr>
+        <td>DATE OF BIRTH</td>
+        <td>
+          Day:
+          <select><option>1</option><option>2</option><option>3</option>...<option>31</option></select>
+          Month:
+          <select><option>Jan</option><option>Feb</option>...<option>Dec</option></select>
+          Year:
+          <select><option>1990</option><option>1991</option>...<option>2025</option></select>
+        </td>
+      </tr>
+      <tr>
+        <td>EMAIL ID</td>
+        <td><input type="email" required></td>
+      </tr>
+      <tr>
+        <td>MOBILE NUMBER</td>
+        <td><input type="text" maxlength="10" pattern="\d{10}" required></td>
+      </tr>
+      <tr>
+        <td>GENDER</td>
+        <td>
+          <input type="radio" name="gender">Male
+          <input type="radio" name="gender">Female
+        </td>
+      </tr>
+      <tr>
+        <td>ADDRESS</td>
+        <td><textarea rows="4" cols="30"></textarea></td>
+      </tr>
+      <tr>
+        <td>CITY</td>
+        <td><input type="text" maxlength="30"></td>
+      </tr>
+      <tr>
+        <td>PIN CODE</td>
+        <td><input type="text" maxlength="6" pattern="\d{6}"></td>
+      </tr>
+      <tr>
+        <td>STATE</td>
+        <td><input type="text" maxlength="30"></td>
+      </tr>
+      <tr>
+        <td>COUNTRY</td>
+        <td><input type="text" value="India" readonly></td>
+      </tr>
+      <tr>
+        <td>HOBBIES</td>
+        <td>
+          <input type="checkbox">Drawing
+          <input type="checkbox">Singing
+          <input type="checkbox">Dancing
+          <input type="checkbox">Sketching
+          <input type="checkbox">Others
+        </td>
+      </tr>
+      <tr>
+        <td>QUALIFICATION</td>
+        <td>
+          <table border="1">
+            <tr>
+              <th>Sl.No</th>
+              <th>Examination</th>
+              <th>Board</th>
+              <th>Percentage</th>
+              <th>Year of Passing</th>
+            </tr>
+            <tr>
+              <td>1</td><td>Class X</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            </tr>
+            <tr>
+              <td>2</td><td>Class XII</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            </tr>
+            <tr>
+              <td>3</td><td>Graduation</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            </tr>
+            <tr>
+              <td>4</td><td>Masters</td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+        <td>
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>
